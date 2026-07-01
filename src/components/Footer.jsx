@@ -19,7 +19,7 @@ const Footer = () => {
         <FaGithub size={24} />
       </a>
       <a
-        href="https://www.linkedin.com/in/vaibhavkumawat0024"
+        href="https://www.linkedin.com/in/vaibhav-kumawat-01b140417"
         target="_blank"
         rel="noopener noreferrer"
       >
